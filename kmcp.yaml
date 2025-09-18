@@ -1,0 +1,23 @@
+name: my-mcp-server
+framework: fastmcp-python
+version: 0.1.0
+description: MCP server built with fastmcp-python
+author: simon
+email: khoandv2@fpt.com
+secrets:
+    local:
+        enabled: false
+        provider: env
+        file: .env.local
+    production:
+        enabled: false
+        provider: kubernetes
+        secretName: my-mcp-server-secrets-production
+        namespace: default
+    staging:
+        enabled: false
+        provider: kubernetes
+        secretName: my-mcp-server-secrets-staging
+        namespace: default
+created_at: 2025-09-18T23:21:54.183525+07:00
+updated_at: 2025-09-18T23:21:54.360038+07:00
