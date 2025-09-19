@@ -1,0 +1,23 @@
+{
+  "name": "my-mcp-server",
+  "version": "1.0.0",
+  "description": "my-mcp-server is a Model Context Protocol (MCP) server built with FastMCP featuring dynamic tool loading.",
+  "homepage": "https://github.com/KhoanDoanVan/kmcp-learning#readme",
+  "bugs": {
+    "url": "https://github.com/KhoanDoanVan/kmcp-learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KhoanDoanVan/kmcp-learning.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

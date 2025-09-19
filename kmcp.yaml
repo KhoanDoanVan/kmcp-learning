@@ -13,11 +13,11 @@ secrets:
         enabled: false
         provider: kubernetes
         secretName: my-mcp-server-secrets-production
-        namespace: default
+        namespace: kagent
     staging:
         enabled: false
         provider: kubernetes
         secretName: my-mcp-server-secrets-staging
-        namespace: default
+        namespace: kagent
 created_at: 2025-09-18T23:21:54.183525+07:00
 updated_at: 2025-09-18T23:21:54.360038+07:00
